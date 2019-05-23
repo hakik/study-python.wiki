@@ -18,4 +18,4 @@
 - highlight-selected
 - script
 - git-clone
-- git-pluse
+- git-plus
